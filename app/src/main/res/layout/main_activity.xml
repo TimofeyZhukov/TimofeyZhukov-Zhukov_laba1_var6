@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/editTextDegree1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Степень первого полинома"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/editTextDegree2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Степень второго полинома"
+        android:inputType="number" />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Сгенерировать и сложить" />
+
+    <TextView
+        android:id="@+id/ourTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Результат появится здесь" />
+</LinearLayout>
